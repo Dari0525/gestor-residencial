@@ -1,0 +1,9 @@
+{
+  "name": "gestor-residencial-e2e",
+  "$schema": "../../node_modules/nx/schemas/project-schema.json",
+  "projectType": "application",
+  "sourceRoot": "apps/gestor-residencial-e2e/src",
+  "implicitDependencies": ["gestor-residencial"],
+  "// targets": "to see all targets run: nx show project gestor-residencial-e2e --web",
+  "targets": {}
+}
