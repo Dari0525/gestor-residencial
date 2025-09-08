@@ -15,7 +15,7 @@
     "skipDefaultLibCheck": true,
     "baseUrl": ".",
     "paths": {
-      "@gestor-residencial/auth": ["core/src/index.ts"]
+      "@gestor-residencial/auth": ["libs/core/src/index.ts"]
     }
   },
   "exclude": ["node_modules", "tmp"]

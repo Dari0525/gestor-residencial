@@ -1,7 +1,7 @@
 {
   "name": "auth",
   "$schema": "../node_modules/nx/schemas/project-schema.json",
-  "sourceRoot": "core/src",
+  "sourceRoot": "libs/core/src",
   "prefix": "core",
   "projectType": "library",
   "tags": ["scope:core", "type:util"],
